@@ -1,0 +1,9 @@
+{
+  "name": "FurNiverse",
+  "short_name": "FurNiverse",
+  "description": "Build characters. Create chemistry. Shape the canon.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070716",
+  "theme_color": "#070716"
+}
