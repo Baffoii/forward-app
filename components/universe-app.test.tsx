@@ -18,3 +18,12 @@ describe("UniverseApp", () => {
     expect(screen.getByLabelText(/character name/i)).toHaveValue("Nova");
   });
 });
+
+describe("Fursona quiz entry point", () => {
+  it("opens the quiz from the hub quick actions", async () => {
+    render(<UniverseApp />);
+    fireEvent.click(screen.getByRole("button", { name: /find your species/i }));
+    expect(await screen.findByRole("heading", { name: /what kind of furry are you\?/i })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: /start the quiz/i })).toBeInTheDocument();
+  });
+});

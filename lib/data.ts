@@ -10,6 +10,7 @@ import {
   Mic2,
   Newspaper,
   Palette,
+  PawPrint,
   Shuffle,
   Sparkles,
   Swords,
@@ -30,6 +31,7 @@ export type ModuleId =
   | "fusion"
   | "roulette"
   | "roast"
+  | "quiz"
   | "games";
 
 export type NavItem = {
@@ -53,6 +55,7 @@ export const navItems: NavItem[] = [
   { id: "fusion", label: "Fursona Fusion", shortLabel: "Fusion", icon: Sparkles, accent: "var(--green)", badge: "POLY" },
   { id: "roulette", label: "Fur Roulette", shortLabel: "Roulette", icon: Shuffle, accent: "var(--violet)" },
   { id: "roast", label: "FurRoast Challenge", shortLabel: "Roast", icon: Mic2, accent: "var(--orange)" },
+  { id: "quiz", label: "Fursona Quiz", shortLabel: "Quiz", icon: PawPrint, accent: "var(--violet)", badge: "NEW" },
   { id: "games", label: "Fur-Games", shortLabel: "Games", icon: Gamepad2, accent: "var(--blue)", badge: "BETA" },
 ];
 
@@ -92,6 +95,7 @@ export const quickModules = [
   { id: "fanfic" as const, title: "Write a new canon", description: "Generate an AO3-style story and save events to lore.", icon: BookOpenText },
   { id: "chat" as const, title: "Open the group chat", description: "Talk in character and watch relationships evolve.", icon: MessagesSquare },
   { id: "roulette" as const, title: "Surprise me", description: "Spin up a complete, editable character concept.", icon: Bot },
+  { id: "quiz" as const, title: "Find your species", description: "Seven questions, eight species, one very confident verdict.", icon: PawPrint },
 ];
 
 export const gameTitles = ["The Last of Paws", "Cyberpup 2077", "Final Furantasy", "Overwoof 2", "Furry Cart", "Five Nights at Furry's"];
