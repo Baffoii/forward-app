@@ -16,6 +16,7 @@ import {
   MessageCircle,
   Newspaper,
   Palette,
+  PawPrint,
   Play,
   Plus,
   RotateCcw,
@@ -30,6 +31,7 @@ import {
 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import { AnimatedGroup, GlowCard, PageTransition, TextEffect, TiltCard } from "@/components/motion-primitives";
+import { FursonaQuiz } from "@/components/fursona-quiz";
 import {
   appMeta,
   fursonas,
@@ -298,6 +300,12 @@ function Roast({ notify }: { notify: (message: string) => void }) {
   </main>;
 }
 
+function Quiz({ notify }: { notify: (message: string) => void }) {
+  return <main className="page"><FeatureHeader eyebrow="Personality lab" title="What Kind of Furry Are You?" description="Seven questions that quietly measure pack instinct, chaos tolerance and softness, then hand you a species, your closest packmates, and the receipts." icon={PawPrint} />
+    <FursonaQuiz notify={notify} />
+  </main>;
+}
+
 function Games({ notify }: { notify: (message: string) => void }) {
   const icons = [Swords, Dna, Gamepad2, Sparkles, Zap, Flame];
   const colors = ["var(--red)", "var(--blue)", "var(--yellow)", "var(--green)", "var(--violet)", "var(--pink)"];
@@ -325,6 +333,7 @@ export function UniverseApp() {
       case "fusion": return <Lab mode="fusion" notify={notify} />;
       case "roulette": return <Lab mode="roulette" notify={notify} />;
       case "roast": return <Roast notify={notify} />;
+      case "quiz": return <Quiz notify={notify} />;
       case "games": return <Games notify={notify} />;
     }
   })();
